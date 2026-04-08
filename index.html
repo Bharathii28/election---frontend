@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Election Monitoring</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Header -->
+<header>
+  <h1>🗳️ Election Monitoring System</h1>
+</header>
+
+<!-- Main Container -->
+<div class="container">
+
+  <!-- Load Data Section -->
+  <section>
+    <button onclick="loadData()">📊 Load Election Data</button>
+    <div id="data"></div>
+  </section>
+
+  <!-- Add Data Section -->
+  <section class="form-section">
+    <h2>Add New Data</h2>
+    <input id="area" placeholder="Enter Area">
+    <input id="turnout" placeholder="Turnout %">
+    <button onclick="addData()">Submit</button>
+  </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
